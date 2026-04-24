@@ -1,0 +1,177 @@
+:root {
+  --verde-escuro: #8a8b63;
+  --verde-claro: #c5c6a0;
+  --rosa-claro: #e6d3d3;
+  --rosa: #c27c7c;
+  --fundo: #f7f5f2;
+  --texto: #4a4a4a;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FUNDO CENTRALIZADO */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #f7f5f2, #eae4dd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* CARD PRINCIPAL */
+
+.card h1 {
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 28px;
+  width: 340px;
+  box-shadow: 
+    0 20px 40px rgba(0,0,0,0.08),
+    0 5px 15px rgba(194, 124, 124, 0.15);
+  text-align: center;
+  position: relative;
+}
+
+/* TÍTULO */
+.card h1 {
+  font-family: 'Lobster', cursive;
+  color: var(--rosa);
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 13px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e8e3dc;
+  color: var(--texto);
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* FOCO NOS INPUTS */
+input:focus, select:focus {
+  border-color: #c27c7c;
+  box-shadow: 0 0 0 3px rgba(194, 124, 124, 0.12);
+}
+
+/* BOTÃO */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: var(--rosa);
+  color: white;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #a96565; /* rosa um pouco mais escuro */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(194, 124, 124, 0.25);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* RESULTADO */
+
+#resultado {
+  margin-top: 18px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-line;
+  transition: all 0.3s ease;
+}
+
+/* Estados */
+
+.resultado-normal {
+  color: #6b8e6b; /* verde suave */
+}
+
+.resultado-alerta {
+  color: #c27c7c; /* seu rosa principal */
+}
+
+.resultado-atencao {
+  color: #b5a76b; /* dourado/oliva */
+}
+
+/* RODAPÉ */
+
+.resultado-normal::before {
+  content: "✔ ";
+}
+
+.resultado-atencao::before {
+  content: "⚠ ";
+}
+
+.resultado-alerta::before {
+  content: "❤ ";
+}
+
+.footer {
+  margin-top: 18px;
+  font-size: 12px;
+  opacity: 0.8;
+  font-family: 'Arial', cursive;
+  color: var(--verde-escuro);
+  text-align: center;
+}
+
+.footer a {
+  text-decoration: none;
+  color: var(--rosa);
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: var(--verde-escuro);
+}
+
+.footer::before {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 1px;
+  background: var(--rosa-claro);
+  margin: 0 auto 10px;
+}
+
+/* LINK DO GITHUB */
+.footer a {
+  text-decoration: none;
+  color: var(--rosa);
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: var(--verde-escuro);
+}
+
+.imc-valor {
+  letter-spacing: 0.3px;
+}

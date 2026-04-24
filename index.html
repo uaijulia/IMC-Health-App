@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <h1>Calculadora de IMC</h1>
+
+      <input type="number" id="peso" placeholder="Peso (kg)">
+      <input type="number" id="altura" placeholder="Altura (m)">
+
+      <select id="sexo">
+        <option value="f">Feminino</option>
+        <option value="m">Masculino</option>
+      </select>
+
+      <button onclick="calcularIMC()">Calcular</button>
+
+      <p id="resultado"></p>
+    </div>
+
+  <p class="footer">
+    Desenvolvido por 
+    <a href="https://github.com/seuusuario" target="_blank">
+      Julia Guedes ♥
+    </a> | 2026
+  </p>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
